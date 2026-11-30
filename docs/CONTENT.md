@@ -82,6 +82,14 @@ One Spanish guide a week, released on Mondays, for the `/es` section. Same hard 
 - Casino facts only from `data/casinos.ts` / `data/casinos-es.ts`. KoalaBet and MetaWin are the LatAm-wide partners; the others restrict some LatAm countries.
 - Caveats start with "Atención: ". VPN rule as in English: privacy yes, never to bypass a country block.
 
+## Long-tail pages (one casino, one question)
+
+Small pages a new domain can rank for: "<Casino> KYC", "<Casino> withdrawal time", "casinos that <specific property>".
+- Title = the exact search phrase; first paragraph answers it; 500–800 words; `casino` set for partner pages.
+- Every casino fact from `data/casinos.ts` or `data/alternatives.ts`, with the section number and a `sources` entry. Third-party claims are labelled "reported".
+- Payout times only from our own tests (`payoutMinutes`); never write "we weren't asked for ID" unless that was recorded.
+- Pace: no more than 30 new pages a day.
+
 ## Check and ship
 
 ```bash
