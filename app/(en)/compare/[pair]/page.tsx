@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
-import { comparePairs, findPair, shortName } from "@/lib/compare";
+import { comparePairs, findPair, shortName, isIndexablePair } from "@/lib/compare";
 import { privacyScore, kycLevelOf, coinsOf } from "@/lib/score";
 import { formatPayout } from "@/lib/format";
 import { ogPath } from "@/lib/og-path";
@@ -53,7 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!p) return {};
   const A = shortName(p.a);
   const B = shortName(p.b);
-  return seo({
+  const meta = seo({
     title: `${A} vs ${B}: KYC, Payouts & Bonus Compared`,
     description: clip(`${A} vs ${B}: ${verdict(p.a, p.b)} Bonuses, coins, limits and VPN rules side by side.`),
     path: `/compare/${p.slug}`,
@@ -61,6 +61,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     type: "article",
     modifiedTime: updated(p.a, p.b),
   });
+  return isIndexablePair(p) ? meta : { ...meta, robots: { index: false, follow: true } };
 }
 
 export default async function ComparePage({ params }: Props) {
@@ -99,7 +100,7 @@ export default async function ComparePage({ params }: Props) {
       : []),
   ];
 
-  const others = comparePairs().filter((x) => x.slug !== p.slug && (x.a.slug === a.slug || x.b.slug === a.slug || x.a.slug === b.slug || x.b.slug === b.slug));
+  const others = comparePairs().filter((x) => isIndexablePair(x) && x.slug !== p.slug && (x.a.slug === a.slug || x.b.slug === a.slug || x.a.slug === b.slug || x.b.slug === b.slug));
 
   return (
     <>

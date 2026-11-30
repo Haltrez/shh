@@ -11,13 +11,13 @@ import { RelatedGuides } from "@/components/Related";
 import { breadcrumbs, faqPage, itemList } from "@/lib/schema";
 import { ogPath } from "@/lib/og-path";
 import { seo } from "@/lib/seo";
-import { comparePairs, shortName } from "@/lib/compare";
+import { comparePairs, shortName, isIndexablePair } from "@/lib/compare";
 import { formatDate } from "@/lib/format";
 
 const year = new Date().getFullYear();
 
 export const metadata: Metadata = seo({
-  title: `No KYC Casinos ${year}: No-Verification Casinos Ranked`,
+  title: `Best No KYC Casinos ${year}: No-Verification, Ranked`,
   description: "No KYC crypto casinos ranked: play without ID verification, see when each casino can still ask, and how fast it pays. Checked against their terms.",
   path: "/no-kyc-casinos",
   image: ogPath.top("all"),
@@ -25,6 +25,9 @@ export const metadata: Metadata = seo({
 });
 
 const FAQ = [
+  { q: "What is the best no KYC casino?", a: "In our ranking, KoalaBet is #1: no KYC until you pass $5,000 in deposits or withdrawals, and payouts in 3 to 5 minutes in our tests. MetaWin is #2: no sign-up form at all, you connect a crypto wallet. Duel paid our test withdrawal in under 3 minutes." },
+  { q: "Which no-KYC casino pays out fastest?", a: "In our tests, MetaWin paid in about 10 seconds and Duel in under 3 minutes. The other casinos we rank paid in 3 to 5 minutes." },
+  { q: "Are there no-KYC casinos for US players?", a: "None of the casinos on this page accept US residents: each lists the US as a restricted country in its terms. In the US, sweepstakes casinos are the legal alternative; see our US sweepstakes casinos page." },
   { q: "What is a no verification casino?", a: "Another name for a no-KYC casino: you can sign up and play without uploading ID. 'No verification' usually means no verification to start, not never." },
   { q: "Can I play at a casino without ID?", a: "Yes. Every casino on this page lets you start without ID. KoalaBet asks for nothing until $5,000 in deposits or withdrawals; MetaWin lets you sign up by connecting a wallet." },
   { q: "Can I withdraw from a no-KYC casino without verification?", a: "Usually, for normal amounts. Each casino's terms set when ID can still be requested, typically for large withdrawals or anti-money-laundering checks. We list the triggers for each." },
@@ -91,12 +94,19 @@ export default function Page() {
             <Link href="/kyc-tracker">KYC policy tracker</Link>.
           </p>
 
+          <h2>Playing from the US?</h2>
+          <p>
+            None of the crypto casinos ranked here accept US residents; each one lists the US as restricted in its
+            terms. If you&apos;re in the US, <Link href="/sweepstakes-casinos">sweepstakes casinos</Link> are the legal
+            option: you play with free Sweeps Coins and redeem winnings for cash prizes.
+          </p>
+
           <h2>VPNs and country rules</h2>
           <Caveat text={VPN_NOTICE} />
 
           <h2>Head-to-head comparisons</h2>
           <ul>
-            {comparePairs().map((x) => (
+            {comparePairs().filter(isIndexablePair).map((x) => (
               <li key={x.slug}><Link href={`/compare/${x.slug}`}>{shortName(x.a)} vs {shortName(x.b)}</Link></li>
             ))}
           </ul>
