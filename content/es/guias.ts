@@ -484,6 +484,63 @@ export const allGuiasEs: GuiaEs[] = [
       { q: "¿Es segura una wallet de extensión del navegador?", a: "Puede serlo, pero las extensiones son un objetivo habitual de phishing. Instálala solo desde la fuente oficial y revisa cada sitio al que la conectas." },
     ],
   },
+  {
+    slug: "como-retirar-cripto-de-un-casino",
+    en: "how-to-withdraw-crypto",
+    title: "Cómo Retirar Cripto de un Casino, Paso a Paso",
+    h1: "Cómo retirar cripto de un casino paso a paso",
+    description:
+      "Elige la red, revisa mínimos y comisiones, conoce qué puede activar un control de identidad y retira primero a tu propia wallet. Qué esperar en cada paso.",
+    updated: "2026-12-14",
+    publishAt: "2026-12-14",
+    category: "Cripto básico",
+    howTo: true,
+    related: ["como-depositar-cripto-en-un-casino", "limites-de-retiro-koalabet"],
+    body: [
+      {
+        type: "p",
+        text: "Retira a una wallet que controles, por una red que tu wallet acepte y por encima del mínimo del casino. La parte de la red es rápida; cualquier espera suele ser la revisión del propio casino.",
+      },
+      {
+        type: "steps",
+        steps: [
+          { name: "Revisa las reglas de retiro", need: "La caja y los términos del casino", text: "Busca el retiro mínimo, la comisión, los límites diarios o mensuales y si un bono activo bloquea los retiros hasta cumplir sus condiciones." },
+          { name: "Consigue una dirección de recepción", need: "Tu propia wallet, en la red correcta", text: "En tu wallet, abre 'Recibir' para la moneda y la red por la que vas a retirar, y copia la dirección." },
+          { name: "Solicita el retiro", need: "La dirección y la red", text: "Pega la dirección en la caja del casino, elige la misma red y revisa los primeros y últimos caracteres. Agrega memo o tag si tu wallet lo pide." },
+          { name: "Espera el procesamiento", need: "Unos minutos", text: "Algunos casinos envían de forma automática; otros revisan cada retiro o solo el primero. Cuando el casino envía, la red lo confirma en segundos o minutos (más en Bitcoin)." },
+          { name: "Pásalo a tu moneda si quieres efectivo", need: "Una cuenta en un exchange", text: "Para convertir la cripto en dinero, envíala desde tu wallet a un exchange y véndela. Guarda registro de cada paso por temas fiscales." },
+        ],
+      },
+      { type: "h2", text: "Qué puede activar un control de identidad al retirar" },
+      {
+        type: "list",
+        items: [
+          "Un retiro mucho mayor de lo habitual.",
+          "Retirar poco después de depositar, casi sin jugar.",
+          "Superar un umbral fijado en los términos (por retiro o acumulado).",
+          "Controles contra el lavado de dinero, incluidas solicitudes de origen de fondos.",
+          "Señales de una segunda cuenta, dispositivos compartidos o juego desde un país restringido.",
+        ],
+      },
+      { type: "h2", text: "Tiempos en los casinos que analizamos" },
+      {
+        type: "table",
+        head: ["Casino", "Retiro en nuestras pruebas"],
+        rows: [["MetaWin", "unos 10 segundos"], ["Duel", "menos de 3 minutos"], ["KoalaBet", "3 a 5 minutos"]],
+        note: "Pruebas propias, noviembre de 2026. Una prueba es un dato, no una garantía.",
+      },
+      {
+        type: "caveat",
+        text: "Atención: los casinos \"sin KYC\" también se reservan el derecho de pedir documentos. En nuestras reseñas citamos lo que dicen sus términos sobre cuándo, para que lo sepas antes de depositar y no después de ganar.",
+      },
+    ],
+    faq: [
+      { q: "¿Por qué mi retiro está pendiente?", a: "Normalmente por una revisión manual: un monto grande, condiciones de un bono o un control rutinario contra el lavado de dinero. La red casi nunca causa esperas largas." },
+      { q: "¿Puedo retirar en otra moneda distinta a la que deposité?", a: "Muchos casinos lo permiten; otros exigen retirar en la moneda del depósito. La caja o los términos lo indican." },
+      { q: "¿Qué pasa si me piden documentos?", a: "Puedes entregarlos o negarte; en ese caso el casino puede retener o rechazar el retiro según sus términos. Por eso indicamos en cada reseña cuándo puede pedirlos." },
+      { q: "¿Conviene retirar directo a un exchange?", a: "Es más seguro retirar primero a tu propia wallet. Algunos exchanges revisan o congelan fondos que vienen de sitios de apuestas." },
+    ],
+  },
 ];
 
 const todayUtc = () => new Date().toISOString().slice(0, 10);
