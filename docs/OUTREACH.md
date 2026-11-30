@@ -4,6 +4,12 @@ Each email has three boxes: **To**, **Subject**, **Body**. Click the copy icon o
 Send from your shhcasinos.com address. Follow up once after 5–7 days if there's no reply.
 Never pitch a site twice: check the log first. Most crypto/gambling sites quote $500+ for a post; we don't pay for placements (decline politely, keep the door open for free pieces or data citations).
 
+## Earned mentions
+
+| Date | Site | URL | Links |
+|---|---|---|---|
+| 2026-11-29 | Monero Observer | https://monero.observer/shh/ | Home + /kyc-tracker (nofollow) |
+
 ## Log (every site pitched)
 
 | # | Site | Email | Type | Sent | Follow up | Reply |
@@ -43,7 +49,7 @@ Never pitch a site twice: check the log first. Most crypto/gambling sites quote 
 | 32 | camocryptcom.org | partners@camocryptcom.org | Free contributor programme (stated; mixed signals) | 2026-11-25 | 2026-12-01 | |
 | 33 | coinyoga.io | editor@coinyoga.io | Free guest post (stated) | 2026-11-25 | 2026-12-01 | |
 | 34 | financialsuccessmd.com | MD@FinancialSuccessMD.com | Free guest post (stated) | 2026-11-25 | 2026-12-01 | |
-| 35 | monero.observer | escapethe3ra@monero.observer | Non-commercial, news tip | 2026-11-25 | 2026-12-01 | REPLIED 11-26: asked about Monero; offered a free Community Message. Replying with text |
+| 35 | monero.observer | escapethe3ra@monero.observer | Non-commercial, news tip | 2026-11-25 | 2026-12-01 | PUBLISHED 2026-11-29: https://monero.observer/shh/ (links to home + /kyc-tracker, nofollow) |
 | 36 | mises.org (Mises Wire) | rwmcmaken@mises.org | Nonprofit, unpaid op-ed | 2026-11-25 | 2026-12-01 | |
 | 37 | guidetomoney.com | kevin@guidetomoney.com | Guest post, no payment either way (conditional) | 2026-11-25 | 2026-12-01 | |
 | 38 | estudiobitcoin.com | info@estudiobitcoin.com | ES, community resource site | 2026-11-25 | 2026-12-01 | |
