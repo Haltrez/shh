@@ -14,6 +14,21 @@ import { guide as metawinKyc } from "./metawin-kyc";
 import { guide as metawinWithdrawalLimits } from "./metawin-withdrawal-limits";
 import { guide as isKoalabetLegit } from "./is-koalabet-legit";
 import { guide as koalabetWithdrawalLimits } from "./koalabet-withdrawal-limits";
+import { guide as sevenBitKyc } from "./7bit-kyc";
+import { guide as cashyKyc } from "./cashy-kyc";
+import { guide as miraxKyc } from "./mirax-kyc";
+import { guide as bitstarzKyc } from "./bitstarz-kyc";
+import { guide as duelKyc } from "./duel-kyc";
+import { guide as stakeKyc } from "./stake-kyc";
+import { guide as bcGameKyc } from "./bc-game-kyc";
+import { guide as roobetKyc } from "./roobet-kyc";
+import { guide as sevenBitWithdrawalTime } from "./7bit-withdrawal-time";
+import { guide as cashyWithdrawalTime } from "./cashy-withdrawal-time";
+import { guide as miraxWithdrawalTime } from "./mirax-withdrawal-time";
+import { guide as bitstarzWithdrawalTime } from "./bitstarz-withdrawal-time";
+import { guide as duelWithdrawalTime } from "./duel-withdrawal-time";
+import { guide as cryptoCasinosKycLimit } from "./crypto-casinos-kyc-limit";
+import { guide as cryptoCasinosWithoutEmail } from "./crypto-casinos-without-email";
 
 import { guide as howToBuyUsdtTrc20 } from "./how-to-buy-usdt-trc20";
 import { guide as wageringRequirementsExplained } from "./wagering-requirements-explained";
@@ -38,6 +53,21 @@ export const weeklyGuides: Guide[] = [
   metawinWithdrawalLimits,
   isKoalabetLegit,
   koalabetWithdrawalLimits,
+  sevenBitKyc,
+  cashyKyc,
+  miraxKyc,
+  bitstarzKyc,
+  duelKyc,
+  stakeKyc,
+  bcGameKyc,
+  roobetKyc,
+  sevenBitWithdrawalTime,
+  cashyWithdrawalTime,
+  miraxWithdrawalTime,
+  bitstarzWithdrawalTime,
+  duelWithdrawalTime,
+  cryptoCasinosKycLimit,
+  cryptoCasinosWithoutEmail,
   // Scheduled (publishAt):
   howToBuyUsdtTrc20,
   wageringRequirementsExplained,

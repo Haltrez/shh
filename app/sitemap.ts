@@ -40,13 +40,13 @@ export default async function sitemap({ id }: { id: Promise<string> }): Promise<
   const d = contentDates();
   const pageDate: Record<string, string> = {
     "/": d.latest, "/no-kyc-casinos": d.casinoDate, "/best-crypto-casinos": d.casinoDate, "/anonymous-casinos": d.casinoDate,
-    "/bonus": d.casinoDate, "/kyc-tracker": d.casinoDate, "/guides": d.guideDate, "/sweepstakes-casinos": "2026-11-21",
+    "/bonus": d.casinoDate, "/kyc-tracker": d.casinoDate, "/kyc-data": d.casinoDate, "/guides": d.guideDate, "/sweepstakes-casinos": "2026-11-21",
   };
   const verified = allCasinos.filter(isPublished);
   // Pages with noindex are left out.
   switch (which) {
     case "pages":
-      return ["/", "/no-kyc-casinos", "/best-crypto-casinos", "/anonymous-casinos", "/bonus", "/kyc-tracker", "/sweepstakes-casinos", "/tools", "/tools/wagering-calculator", "/tools/crypto-fee-calculator", ...altBrands.map((b) => `/alternatives/${b.slug}`), "/guides", "/how-we-rate", "/responsible-gambling", "/about", "/contact", "/affiliate-disclosure", "/privacy"].map(
+      return ["/", "/no-kyc-casinos", "/best-crypto-casinos", "/anonymous-casinos", "/bonus", "/kyc-tracker", "/kyc-data", "/sweepstakes-casinos", "/tools", "/tools/wagering-calculator", "/tools/crypto-fee-calculator", ...altBrands.map((b) => `/alternatives/${b.slug}`), "/guides", "/how-we-rate", "/responsible-gambling", "/about", "/contact", "/affiliate-disclosure", "/privacy"].map(
         (p) => ({ url: absolute(p), lastModified: pageDate[p] ?? STATIC_PAGES_DATE }),
       );
     case "reviews":

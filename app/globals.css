@@ -647,3 +647,11 @@ table.cmp tbody tr:hover td { background: var(--surface-2); }
 .tracker td { font-family: inherit !important; font-size: 14.5px !important; }
 .changelog { list-style: none; padding: 0 !important; display: grid; gap: 10px; }
 .layout-article > * { min-width: 0; }
+
+/* Geo targeting (proxy.ts + GEO_SCRIPT): in countries the casinos don't accept, hide offers, show a notice. */
+.geo-notice { display: none; background: #1a1d27; border-bottom: 1px solid var(--line); color: var(--text-dim); font-size: 14px; padding: 10px 0; }
+.geo-notice a { color: var(--accent); }
+html[data-geo="US"].geo-noffer .geo-notice-us, html[data-geo="GB"].geo-noffer .geo-notice-gb { display: block; }
+.geo-noffer a[href^="/go/"]:not([href^="/go/casino-click"]):not([href^="/go/freespin"]):not([href^="/go/vpn"]) { display: none !important; }
+.geo-noffer .sticky-cta { display: none !important; }
+html[data-geo="GB"] a[href^="/go/casino-click"], html[data-geo="GB"] a[href^="/go/freespin"] { display: none !important; }

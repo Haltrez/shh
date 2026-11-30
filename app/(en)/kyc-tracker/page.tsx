@@ -35,7 +35,8 @@ export default function KycTracker() {
         <h1>Crypto casino KYC tracker</h1>
         <p className="lead dim prose" style={{ fontSize: "1.1rem" }}>
           When can each crypto casino ask for your ID? Every row comes from the casino&apos;s own terms, KYC policy or
-          help centre, with a source link and the date we last checked. Free to cite with a link.
+          help centre, with a source link and the date we last checked. Free to cite with a link. The full table,
+          with trigger amounts, payout times and licences, is on the <Link href="/kyc-data">KYC data page</Link> (free CSV).
         </p>
       </div>
 

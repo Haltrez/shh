@@ -54,6 +54,7 @@ export function GET() {
     "",
     "## Tools and data",
     "",
+    `- [KYC data table](${abs("/kyc-data")}): when each casino asks for ID, trigger amounts, tested payout times, licences. Free CSV: ${abs("/data/kyc-table.csv")}`,
     `- [Casino dataset (JSON)](${abs("/data/casinos.json")}): every ranked casino's KYC rule, payout time, coins, licence and sources.`,
     `- [Wagering calculator](${abs("/tools/wagering-calculator")})`,
     `- [Crypto fee calculator](${abs("/tools/crypto-fee-calculator")})`,

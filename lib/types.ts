@@ -77,6 +77,8 @@ export type Casino = {
   /** Minimum deposit in USD equivalent. */
   minDepositUsd?: Sourced<number>;
   withdrawalLimits?: Sourced<string>;
+  /** A stated amount that triggers mandatory KYC, in plain words, if the casino gives one. */
+  kycThreshold?: string;
   /** Only fill from our own verified test withdrawals. Minutes. */
   payoutMinutes?: {
     value: number;

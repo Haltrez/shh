@@ -43,6 +43,13 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ casi
   }
 
   const target = slug === "vpn" ? vpn.affiliateUrl : findCasino(slug)?.affiliateUrl;
+
+  // Crypto casinos don't accept US or UK players: send those visitors to information, not the offer.
+  if (slug !== "vpn" && findCasino(slug) && (country === "US" || country === "GB")) {
+    const info = country === "US" ? "/sweepstakes-casinos" : `/reviews/${slug}`;
+    log({ target: slug, from, pos: base.searchParams.get("pos"), country, link: `geo-${country.toLowerCase()}` });
+    return NextResponse.redirect(new URL(info, base), { status: 302, headers });
+  }
   log({ target: slug, from, pos: base.searchParams.get("pos"), country });
 
   if (!target) {

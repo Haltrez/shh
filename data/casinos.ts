@@ -32,6 +32,7 @@ export const casinos: Casino[] = [
     name: "KoalaBet",
     latam: true, // all LatAm countries accepted, confirmed with the partner (Nov 2026)
     featured: true, // paid placement: shown with the "Featured" label
+    kycThreshold: "$5,000 in deposits or withdrawals (confirmed by KoalaBet)",
     priority: 2,
     logo: "/logos/koalabet.svg",
     logoAspect: 1,
@@ -167,6 +168,7 @@ export const casinos: Casino[] = [
   {
     slug: "7bit",
     name: "7Bit Casino",
+    kycThreshold: "0.03 BTC in total payments (§9.2)",
     logo: "/logos/7bit.svg",
     logoAspect: 1.8,
     affiliateUrl: "https://7bit.partners/piymfrjsr",
