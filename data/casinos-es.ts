@@ -65,23 +65,23 @@ export const casinosEs: Record<string, CasinoEs> = {
     payout: "~10 segundos",
   },
   "7bit": {
-    summary: "Sin documento para empezar. El KYC es obligatorio cuando tus pagos acumulados llegan a 0,03 BTC.",
+    summary: "Sin documento para empezar. El KYC es obligatorio cuando tus pagos acumulados llegan a unos 0,03 BTC (32 mBTC en diciembre de 2026).",
     verdict:
-      "7Bit te deja empezar sin documento y sus términos son claros sobre cuándo cambia eso: el KYC es obligatorio cuando tus pagos acumulados llegan a 0,03 BTC. En nuestras pruebas los retiros llegaron en 3 a 5 minutos, pero sus límites semanales y mensuales son bajos para quien gane mucho.",
+      "7Bit te deja empezar sin documento y sus términos son claros sobre cuándo cambia eso: el KYC es obligatorio cuando tus pagos acumulados llegan a unos 0,03 BTC (32 mBTC en diciembre de 2026). En nuestras pruebas los retiros llegaron en 3 a 5 minutos, pero sus límites semanales y mensuales son bajos para quien gane mucho.",
     pros: [
       "Sin documento para empezar a jugar",
-      "Umbral de KYC claro en los términos: 0,03 BTC en pagos acumulados",
+      "Umbral de KYC claro en los términos: unos 0,03 BTC en pagos acumulados",
       "Retiros en 3–5 minutos en nuestras pruebas",
       "El paquete de bienvenida más grande: 325 % hasta 5,25 BTC + 250 giros gratis",
     ],
     cons: [
-      "KYC obligatorio al superar 0,03 BTC en pagos",
-      "Límites de retiro bajos: 0,15 BTC por semana, 0,6 BTC por mes",
+      "KYC obligatorio al superar unos 0,03 BTC en pagos",
+      "Límites de retiro bajos: 0,16 BTC por semana y 0,64 BTC por mes (dic. 2026)",
       "La revisión de KYC puede tardar hasta 30 días hábiles",
       "Aplican términos del bono; léelos antes de activarlo",
     ],
     offer: "325 % hasta 5,25 BTC + 250 giros gratis",
-    withdrawalLimits: "Mín. 0,3 mBTC; 0,15 BTC por semana, 0,6 BTC por mes",
+    withdrawalLimits: "Mín. 0,32 mBTC; 0,16 BTC por semana y 0,64 BTC por mes en diciembre de 2026 (montos fijos convertidos a tu moneda)",
     payout: "3–5 min",
   },
   cashy: {
@@ -104,25 +104,30 @@ export const casinosEs: Record<string, CasinoEs> = {
     payout: "3–5 min",
   },
   mirax: {
-    summary: "Sin documento para registrarte y jugar. Mirax puede verificarte antes de cualquier retiro.",
+    summary: "El KYC es obligatorio cuando tus pagos acumulados llegan a 2.000 €. Los términos también permiten pedir documentos al registrarte y antes de cualquier retiro.",
     verdict:
-      "Mirax no pide documento para registrarte ni jugar, pero sus términos le permiten verificarte antes de cualquier retiro, incluso por videollamada. En nuestras pruebas los retiros llegaron en 3 a 5 minutos. No te fíes del marketing de \"anonimato total\": sus propios términos no lo prometen.",
+      "Los términos actuales de Mirax son más estrictos que su marketing: el KYC es obligatorio cuando tus pagos acumulados llegan a 2.000 €, y además permiten pedir documentos al registrarte y antes de cualquier retiro, incluso con verificación por video o biométrica. En nuestras pruebas los retiros llegaron en 3 a 5 minutos, y hay límites: 10.000 € por semana y 40.000 € por mes (0,14 y 0,56 BTC en diciembre de 2026).",
     pros: [
-      "Sin documento para registrarte o jugar",
+      "Monto de KYC claro en los términos: 2.000 € en pagos acumulados",
       "Retiros en 3–5 minutos en nuestras pruebas",
-      "Límite semanal amplio: 10.000 €",
+      "17 monedas, entre ellas BTC, USDT, SOL y LTC",
       "Gran paquete de bienvenida: 325 % hasta 5 BTC + 150 giros gratis",
     ],
     cons: [
-      "Puede verificarte antes de cualquier retiro, incluso por videollamada",
-      "El marketing de \"anonimato total\" exagera lo que permiten sus términos",
-      "Aún no listamos las monedas aceptadas",
+      "Los términos permiten pedir documentos al registrarte y antes de cualquier retiro",
+      "Límites: 10.000 € por semana y 40.000 € por mes (0,14 y 0,56 BTC en diciembre de 2026)",
+      "Los términos actuales no indican licencia ni operador",
       "Aplican términos del bono; léelos antes de activarlo",
     ],
+    kycInPractice: [
+      "Los términos dicen que para registrarte debes aportar documento y comprobante de domicilio, y que el KYC puede aplicarse al registrarte, antes de depósitos o retiros, o al alcanzar umbrales legales o de riesgo.",
+      "El KYC es obligatorio cuando tus pagos acumulados llegan a 2.000 €. Mirax puede pedir documento con foto, comprobante de domicilio, comprobante de pago, origen de fondos y verificación por video, biométrica o de prueba de vida.",
+    ],
     offer: "325 % hasta 5 BTC + 150 giros gratis",
-    withdrawalLimits: "Mín. 20 €; 10.000 € por semana, 40.000 € por mes",
+    withdrawalLimits: "Mín. 20 €; 10.000 € por semana y 40.000 € por mes (0,14 y 0,56 BTC en diciembre de 2026)",
     payout: "3–5 min",
   },
+
   bitstarz: {
     summary: "Sin documento para registrarte o depositar. BitStarz puede pedir documentos antes de pagar; los términos no fijan un monto.",
     verdict:

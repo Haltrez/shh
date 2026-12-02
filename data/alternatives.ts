@@ -47,7 +47,7 @@ export const altBrands: AltBrand[] = [
       "ID verification before the first withdrawal, per most reviews",
       "Tiered KYC that can escalate to proof of address and source of funds",
     ],
-    lastChecked: "2026-11-20",
+    lastChecked: "2026-12-02",
   },
   {
     slug: "bc-game",
@@ -59,7 +59,7 @@ export const altBrands: AltBrand[] = [
     facts: [
       { text: "Verification may be required before an Account is activated, before deposits or withdrawals, when unusual activity is detected, or periodically (§6.3).", source: BC_TERMS },
       { text: "Requirements can include selfie or biometric verification and proof of crypto wallet ownership (§6.2).", source: BC_TERMS },
-      { text: "Using a VPN to access the services from a restricted jurisdiction or to circumvent regulatory requirements is not allowed (§13.7).", source: BC_TERMS },
+      { text: "Where a VPN or proxy is used to access the services from a restricted jurisdiction or to get around regulatory or promotional restrictions, BC.Game may take proportionate action under its terms (§13.7).", source: BC_TERMS },
     ],
     licence: { value: "Anjouan (Comoros), ALSI-202410011-FI1; operated by Twocent Technology Limited (Belize)", source: BC_TERMS },
     restricted: {
@@ -71,7 +71,7 @@ export const altBrands: AltBrand[] = [
       "Selfie or biometric checks can be required",
       "Long restricted-country list",
     ],
-    lastChecked: "2026-11-20",
+    lastChecked: "2026-12-02",
   },
   {
     slug: "roobet",
@@ -89,7 +89,7 @@ export const altBrands: AltBrand[] = [
       "Identity checks can start at registration",
       "Source-of-funds checks depending on activity",
     ],
-    lastChecked: "2026-11-20",
+    lastChecked: "2026-12-02",
   },
 ];
 

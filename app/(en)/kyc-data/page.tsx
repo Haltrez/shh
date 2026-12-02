@@ -22,7 +22,7 @@ const FAQ = [
   { q: "Can I use this data?", a: "Yes, free, with a link to this page. Download the CSV below; its first line is the citation." },
   { q: "Where does the data come from?", a: "Each casino's own terms, KYC policy or help centre, linked in the table. Payout times are from our own test withdrawals; casinos we haven't tested say so." },
   { q: "How often is it updated?", a: "Casinos are re-checked against their terms regularly, and the date of the last check is in each row. Changes are logged on the KYC tracker." },
-  { q: "Which casinos state a KYC trigger amount?", a: "Only two of the casinos we rank give an amount: 7Bit Casino (0.03 BTC in total payments) and KoalaBet ($5,000 in deposits or withdrawals, confirmed by KoalaBet). The rest can ask for ID at their discretion." },
+  { q: "Which casinos state a KYC trigger amount?", a: "Three of the casinos we rank give an amount: 7Bit Casino (0.03 BTC in total payments), Mirax Casino (€2,000 in cumulative payments) and KoalaBet ($5,000 in deposits or withdrawals, confirmed by KoalaBet). The rest can ask for ID at their discretion." },
 ];
 
 export default function KycData() {

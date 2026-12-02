@@ -6,7 +6,7 @@ export const guide: Guide = {
   h1: "Curaçao's reform one year on: where crypto casinos are licensed now",
   description:
     "Curaçao now licenses casinos directly and set crypto rules in June 2026, while many operators moved to Anjouan. What changed, and how to check a licence.",
-  updated: "2026-11-19",
+  updated: "2026-12-02",
   category: "Trends & news",
   howTo: true,
   relatedGuides: ["no-kyc-casino-trends-2026", "what-is-kyc-at-casinos", "crypto-privacy-regulation-2026"],
@@ -68,9 +68,12 @@ export const guide: Guide = {
         ["Cashy", "Curaçao Gaming Control Board, OGL/2024/165/0185"],
         ["BitStarz", "Curaçao, OGL/2024/165/0185 (same operator as Cashy)"],
         ["7Bit Casino", "Curaçao Gaming Authority, OGL/2023/147/0081"],
-        ["Mirax Casino", "Tobique Gaming Commission, licence 0000091"],
+        ["Mirax Casino", "None named in its current terms (they refer to Curaçao law)"],
+        ["KoalaBet", "Anjouan, ALSI-202508036-FI1"],
+        ["MetaWin", "Anjouan, ALSI-202602025-FI1"],
+        ["Duel", "Anjouan, ALSI-202411026-FI1"],
       ],
-      note: "From each casino's own terms, checked for our reviews. Licences can change; recheck before you deposit.",
+      note: "From each casino's own terms, last re-checked 2 December 2026. Licences can change; recheck before you deposit.",
     },
     { type: "h2", text: "How to check a casino's licence yourself" },
     {

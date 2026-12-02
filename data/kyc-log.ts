@@ -6,6 +6,24 @@ export type KycLogEntry = { date: string; casino: string; change: string; source
 
 export const kycLog: KycLogEntry[] = [
   {
+    date: "2026-12-02",
+    casino: "7Bit Casino",
+    change: "Clarified: the KYC threshold and withdrawal caps are fixed amounts the terms convert into your currency, so the BTC figures move with the price (KYC at 32 mBTC, caps 0.16 / 0.64 BTC on 2 Dec 2026). Terms unchanged since 15.06.2026.",
+    source: "https://7bitcasino.com/terms-and-conditions",
+  },
+  {
+    date: "2026-12-02",
+    casino: "Mirax Casino",
+    change: "Terms (effective 15.06.2026) now make KYC mandatory at €2,000 in cumulative payments (§10), allow ID checks at registration (§8–9), and set caps of 0.14 BTC a week and 0.56 BTC a month. No licence is named in the current terms. Level stays KYC on request; score lowered.",
+    source: "https://www.miraxcasino.com/terms-and-conditions",
+  },
+  {
+    date: "2026-12-02",
+    casino: "BC.Game",
+    change: "Corrected wording: the terms say VPN use is not automatically prohibited, but BC.Game may act where one is used from a restricted jurisdiction or to get around regulatory rules (§13.7).",
+    source: "https://bc.game/help/terms-service",
+  },
+  {
     date: "2026-11-25",
     casino: "Duel",
     change: "Our test withdrawal arrived in under 3 minutes.",
