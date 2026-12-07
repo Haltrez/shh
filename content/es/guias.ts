@@ -541,6 +541,63 @@ export const allGuiasEs: GuiaEs[] = [
       { q: "¿Conviene retirar directo a un exchange?", a: "Es más seguro retirar primero a tu propia wallet. Algunos exchanges revisan o congelan fondos que vienen de sitios de apuestas." },
     ],
   },
+  {
+    slug: "usdt-trc20-vs-erc20",
+    en: "usdt-trc20-vs-erc20",
+    title: "USDT TRC20 vs ERC20: Cuál Usar para Depositar",
+    h1: "USDT en TRC20 o ERC20: ¿cuál conviene usar?",
+    description:
+      "Es la misma moneda en redes distintas. TRC20 suele ser más barata y ERC20 más aceptada. Cómo elegir y por qué confundirlas hace perder depósitos.",
+    updated: "2026-12-21",
+    publishAt: "2026-12-21",
+    category: "Cripto básico",
+    related: ["como-comprar-usdt-trc20", "como-depositar-cripto-en-un-casino"],
+    body: [
+      {
+        type: "p",
+        text: "TRC20 (Tron) suele ser más barata para enviar. ERC20 (Ethereum) la aceptan más wallets y exchanges, pero normalmente cuesta más. Usa la que el casino acepte y te salga más barata, y nunca envíes por una red si la dirección del casino es de la otra.",
+      },
+      {
+        type: "table",
+        head: ["", "TRC20 (Tron)", "ERC20 (Ethereum)"],
+        rows: [
+          ["La dirección empieza por", "T", "0x"],
+          ["Comisión pagada en", "TRX / energía", "ETH"],
+          ["Costo típico", "Bajo a moderado", "Moderado a alto"],
+          ["Velocidad", "Alrededor de un minuto", "Unos minutos"],
+          ["Aceptación", "La mayoría de los casinos cripto", "Casi en todas partes"],
+        ],
+      },
+      { type: "h2", text: "La comprobación que salva depósitos" },
+      {
+        type: "p",
+        text: "Una dirección TRC20 empieza por T. Una dirección ERC20 empieza por 0x. Si el casino muestra una y la pantalla de envío de tu wallet espera la otra, detente: elegiste la red equivocada en uno de los dos lados.",
+      },
+      { type: "h2", text: "Otras redes de USDT" },
+      {
+        type: "p",
+        text: "USDT también circula en Solana, BNB Smart Chain, Polygon y varias redes de capa 2. Algunos casinos las aceptan. La regla es la misma: la red de tu pantalla de envío debe coincidir con la de la página de depósito.",
+      },
+      { type: "h2", text: "Cuál elegir en la práctica" },
+      {
+        type: "list",
+        items: [
+          "Para montos pequeños y frecuentes: TRC20, si tienes un poco de TRX para la comisión.",
+          "Si tu exchange o tu wallet no soporta Tron: ERC20, sabiendo que la comisión puede ser mayor.",
+          "Si el casino acepta Solana: también suele ser barata y rápida.",
+        ],
+      },
+      {
+        type: "caveat",
+        text: "Atención: Tether puede congelar USDT a nivel del token en cualquiera de estas redes. Es raro para usuarios comunes, pero conviene saberlo: una stablecoin no es efectivo en tu bolsillo.",
+      },
+    ],
+    faq: [
+      { q: "¿Puedo enviar USDT TRC20 a una dirección ERC20?", a: "No. Son redes distintas: los fondos no llegarán a la cuenta prevista y recuperarlos es incierto." },
+      { q: "¿Por qué necesito TRX para enviar USDT en Tron?", a: "Tron cobra las comisiones en TRX (o energía, que se obtiene al hacer staking de TRX). Sin eso, la transferencia no sale." },
+      { q: "¿Qué red es más rápida?", a: "Ambas son rápidas: Tron suele confirmar en un minuto y Ethereum en unos minutos. Las reglas de acreditación del casino pesan más." },
+    ],
+  },
 ];
 
 const todayUtc = () => new Date().toISOString().slice(0, 10);

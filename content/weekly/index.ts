@@ -38,6 +38,7 @@ import { guide as howToBuyLitecoin } from "./how-to-buy-litecoin";
 import { guide as howToSpotACryptoCasinoScam } from "./how-to-spot-a-crypto-casino-scam";
 import { guide as seedPhraseSafety } from "./seed-phrase-safety";
 import { guide as cryptoCasinoDataBreaches } from "./crypto-casino-data-breaches";
+import { guide as howToCashOutCryptoToBank } from "./how-to-cash-out-crypto-to-bank";
 
 export const weeklyGuides: Guide[] = [
   sentCryptoWrongNetwork,
@@ -77,4 +78,5 @@ export const weeklyGuides: Guide[] = [
   howToSpotACryptoCasinoScam,
   seedPhraseSafety,
   cryptoCasinoDataBreaches,
+  howToCashOutCryptoToBank,
 ];
