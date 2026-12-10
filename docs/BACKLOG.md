@@ -20,7 +20,7 @@ Take the first unchecked topic. Tick it with the publish date when it's live. Ad
 - [x] how-to-spot-a-crypto-casino-scam (scheduled 2026-12-10) — "How to spot a crypto casino scam" (Privacy)
 - [x] seed-phrase-safety (scheduled 2026-12-14) — "Seed phrase safety: the rules that actually matter" (Privacy)
 - [x] how-to-cash-out-crypto-to-bank (scheduled 2026-12-21) — "How to cash out crypto winnings to your bank" (Money)
-- [ ] how-to-buy-solana — "How to buy Solana (SOL) for casino deposits" (Crypto basics)
+- [x] how-to-buy-solana (scheduled 2026-12-24) — "How to buy Solana (SOL) for casino deposits" (Crypto basics)
 - [ ] what-documents-do-casinos-ask-for — "What documents do crypto casinos ask for in KYC?" (Casino know-how)
 - [ ] crypto-gambling-budget — "How to set a crypto gambling budget (and stick to it)" (Money)
 - [ ] tron-energy-explained — "Tron energy and bandwidth: why USDT transfers need TRX" (Crypto basics)

@@ -39,6 +39,7 @@ import { guide as howToSpotACryptoCasinoScam } from "./how-to-spot-a-crypto-casi
 import { guide as seedPhraseSafety } from "./seed-phrase-safety";
 import { guide as cryptoCasinoDataBreaches } from "./crypto-casino-data-breaches";
 import { guide as howToCashOutCryptoToBank } from "./how-to-cash-out-crypto-to-bank";
+import { guide as howToBuySolana } from "./how-to-buy-solana";
 
 export const weeklyGuides: Guide[] = [
   sentCryptoWrongNetwork,
@@ -79,4 +80,5 @@ export const weeklyGuides: Guide[] = [
   seedPhraseSafety,
   cryptoCasinoDataBreaches,
   howToCashOutCryptoToBank,
+  howToBuySolana,
 ];
