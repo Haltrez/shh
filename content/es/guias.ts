@@ -598,6 +598,71 @@ export const allGuiasEs: GuiaEs[] = [
       { q: "¿Qué red es más rápida?", a: "Ambas son rápidas: Tron suele confirmar en un minuto y Ethereum en unos minutos. Las reglas de acreditación del casino pesan más." },
     ],
   },
+  {
+    slug: "que-es-kyc-en-casinos",
+    en: "what-is-kyc-at-casinos",
+    title: "¿Qué Es el KYC en los Casinos Cripto?",
+    h1: "¿Qué es el KYC en un casino y cuándo te lo pueden pedir?",
+    description:
+      "KYC significa conocer a tu cliente: verificar tu identidad. Qué significa 'sin KYC' de verdad, qué lo activa y cómo leer los términos antes de depositar.",
+    updated: "2026-12-28",
+    publishAt: "2026-12-28",
+    category: "Privacidad",
+    related: ["es-anonimo-apostar-con-cripto", "como-retirar-cripto-de-un-casino"],
+    body: [
+      {
+        type: "p",
+        text: "El KYC (Know Your Customer, \"conoce a tu cliente\") es el proceso de demostrar quién eres: documento de identidad, una selfie y a veces comprobante de domicilio. Un casino \"sin KYC\" te deja registrarte y jugar sin eso, pero casi todos se reservan el derecho de pedirlo más adelante.",
+      },
+      { type: "h2", text: "Los tres niveles que usamos" },
+      {
+        type: "table",
+        head: ["Etiqueta", "Qué significa"],
+        rows: [
+          ["Sin KYC", "Sin documento al registrarte ni en retiros normales. Los términos permiten controles en casos concretos, que indicamos."],
+          ["KYC a petición", "Sin documento al registrarte, pero los términos fijan umbrales o situaciones en las que se piden documentos con frecuencia."],
+          ["KYC completo", "Documento obligatorio antes de jugar."],
+        ],
+      },
+      { type: "h2", text: "Qué suele activar un control" },
+      {
+        type: "list",
+        items: [
+          "Retiros por encima de un monto fijado, por operación o acumulado.",
+          "Controles contra el lavado de dinero que exige la licencia del casino.",
+          "Solicitudes de origen de fondos cuando el saldo es grande.",
+          "Sospecha de cuentas duplicadas, abuso de bonos o juego desde un país restringido.",
+          "Un requerimiento del regulador o de un socio de pagos.",
+        ],
+      },
+      { type: "h2", text: "Casinos que indican un monto" },
+      {
+        type: "p",
+        text: "Pocos casinos dicen cuándo empieza el KYC. Entre los que analizamos: 7Bit lo hace obligatorio al llegar a unos 0,03 BTC en pagos acumulados y Mirax al llegar a 2.000 €. KoalaBet nos confirmó que no pide KYC hasta superar 5.000 $ en depósitos o retiros. El resto puede pedir documentos a su criterio.",
+      },
+      { type: "h2", text: "Cómo leer los términos de un casino en cinco minutos" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Busca en los términos \"verification\", \"KYC\", \"documents\" e \"identity\".",
+          "Busca \"VPN\" y \"restricted\" para ver las reglas de países.",
+          "Revisa los límites de retiro y cualquier monto que mencione la verificación.",
+          "Mira los términos del bono por si bloquean retiros.",
+          "Fíjate en la fecha. Los términos cambian, así que guarda capturas de lo importante.",
+        ],
+      },
+      {
+        type: "caveat",
+        text: "Atención: si un casino te pide documentos y te niegas, normalmente puede retener o rechazar el retiro según sus términos. Decide si los entregarías antes de depositar, no después de ganar.",
+      },
+    ],
+    faq: [
+      { q: "¿Por qué un casino sin KYC pide documentos?", a: "Su licencia y sus socios de pagos exigen controles contra el lavado de dinero. \"Sin KYC\" describe lo habitual, no una promesa de que nunca te lo pedirán." },
+      { q: "¿Qué documentos suelen pedir?", a: "Normalmente documento con foto, comprobante de domicilio de menos de 90 días y comprobante de pago; a veces origen de fondos o una videollamada." },
+      { q: "¿Es legal un casino sin KYC?", a: "Depende de la licencia del casino y de la ley de tu país. Juega solo donde el juego online sea legal para ti." },
+    ],
+  },
 ];
 
 const todayUtc = () => new Date().toISOString().slice(0, 10);
