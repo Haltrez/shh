@@ -41,6 +41,7 @@ import { guide as cryptoCasinoDataBreaches } from "./crypto-casino-data-breaches
 import { guide as howToCashOutCryptoToBank } from "./how-to-cash-out-crypto-to-bank";
 import { guide as howToBuySolana } from "./how-to-buy-solana";
 import { guide as whatDocumentsDoCasinosAskFor } from "./what-documents-do-casinos-ask-for";
+import { guide as cryptoGamblingBudget } from "./crypto-gambling-budget";
 
 export const weeklyGuides: Guide[] = [
   sentCryptoWrongNetwork,
@@ -83,4 +84,5 @@ export const weeklyGuides: Guide[] = [
   howToCashOutCryptoToBank,
   howToBuySolana,
   whatDocumentsDoCasinosAskFor,
+  cryptoGamblingBudget,
 ];
