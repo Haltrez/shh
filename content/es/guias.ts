@@ -663,6 +663,76 @@ export const allGuiasEs: GuiaEs[] = [
       { q: "¿Es legal un casino sin KYC?", a: "Depende de la licencia del casino y de la ley de tu país. Juega solo donde el juego online sea legal para ti." },
     ],
   },
+  {
+    slug: "envie-cripto-a-la-red-equivocada",
+    en: "sent-crypto-wrong-network",
+    title: "Envié Cripto a la Red Equivocada: Qué Hacer",
+    h1: "Envié cripto por la red equivocada: qué hacer ahora",
+    description:
+      "La cripto enviada por la red equivocada a menudo se recupera, según quién controle la dirección. Cómo comprobarlo, qué decir al soporte y qué evitar.",
+    updated: "2027-01-04",
+    publishAt: "2027-01-04",
+    category: "Cripto básico",
+    howTo: true,
+    related: ["usdt-trc20-vs-erc20", "como-depositar-cripto-en-un-casino"],
+    body: [
+      {
+        type: "p",
+        text: "No entres en pánico y no envíes más. Recuperar los fondos depende de una sola cosa: quién controla la clave privada de la dirección a la que enviaste. Si es tu propia wallet, normalmente puedes recuperarlos tú. Si es una dirección de depósito de un casino o exchange, solo ellos pueden, y a su criterio.",
+      },
+      { type: "h2", text: "Primero, averigua qué pasó" },
+      {
+        type: "steps",
+        steps: [
+          { name: "Consigue el ID de la transacción", need: "El historial de tu wallet", text: "Abre la transacción en tu wallet y copia su ID (también llamado hash o TXID). Lo necesitarás en todos los pasos siguientes." },
+          { name: "Búscala en un explorador de bloques", need: "El explorador de la red por la que enviaste", text: "Tu wallet suele enlazarlo. Revisa tres cosas: que esté confirmada, que la dirección de destino sea la que querías y por qué red salió." },
+          { name: "Compara con la página de depósito", need: "La caja del casino o la wallet de destino", text: "Anota la red que pedía la página de depósito. La diferencia entre lo que pedía y lo que enviaste te dice en cuál de los casos de abajo estás." },
+        ],
+      },
+      { type: "h2", text: "Los cuatro casos más comunes" },
+      {
+        type: "table",
+        head: ["Qué pasó", "¿Se puede recuperar?", "Quién puede hacerlo"],
+        rows: [
+          ["Enviaste a tu propia wallet por otra red EVM (por ejemplo BNB Smart Chain en vez de Ethereum)", "Normalmente sí", "Tú: agrega esa red en tu wallet; la misma dirección guarda los fondos allí"],
+          ["Enviaste a la dirección de un casino o exchange por otra red EVM", "A veces", "Solo el casino o el exchange, si ofrece recuperación para esa red"],
+          ["Faltó o estaba mal el memo o tag (XRP y otras)", "Normalmente sí", "La plataforma de destino, cuando pruebes la transacción"],
+          ["Enviaste un token que esa dirección no admite", "Rara vez", "Solo quien controla la clave de destino"],
+        ],
+        note: "Las redes EVM (Ethereum, BNB Smart Chain, Polygon, Arbitrum, Base y otras) usan el mismo formato de dirección; por eso pasan estas confusiones y por eso muchas tienen arreglo.",
+      },
+      { type: "h2", text: "Si enviaste a un casino" },
+      {
+        type: "p",
+        text: "Escribe al soporte de inmediato, por escrito. Dales el ID de la transacción, la moneda, el monto, la red que usaste, la red que pedía la página de depósito y tu usuario. Sé breve y concreto. Algunos casinos pueden recuperar los fondos, a veces con una comisión; otros no, porque requiere trabajo manual con sus claves.",
+      },
+      {
+        type: "caveat",
+        text: "Atención: ningún agente de soporte legítimo te pedirá tu frase semilla ni tu clave privada. Quien lo haga intenta vaciar tu wallet.",
+      },
+      { type: "h2", text: "Evita los \"servicios de recuperación\"" },
+      {
+        type: "p",
+        text: "A quien publica que perdió un depósito le escriben enseguida \"expertos en recuperación\" que piden un pago por adelantado. Son estafas: nadie fuera del casino o de tu propia wallet puede mover fondos de una dirección que no controla.",
+      },
+      { type: "h2", text: "Cómo evitar que vuelva a pasar" },
+      {
+        type: "list",
+        ordered: true,
+        items: [
+          "Copia una dirección de depósito nueva desde la caja cada vez.",
+          "Elige en tu pantalla de envío exactamente la misma red que la página de depósito. Si tu wallet no ofrece esa red, no envíes.",
+          "Revisa el formato: las direcciones TRC20 empiezan por T y las EVM por 0x.",
+          "Envía primero un monto pequeño de prueba, espera a que se acredite y luego envía el resto.",
+        ],
+      },
+    ],
+    faq: [
+      { q: "¿La cripto enviada por la red equivocada se pierde para siempre?", a: "No siempre. Si controlas la wallet de destino, normalmente la recuperas cambiando de red. Si la controla un casino o exchange, depende de ellos." },
+      { q: "¿Un casino puede negarse a recuperar mi depósito?", a: "Sí. Recuperarlo requiere trabajo manual y muchos términos dicen que los depósitos por redes no admitidas pueden perderse. Escribe rápido y con educación; algunos ayudan." },
+      { q: "¿Debo pagar a alguien que dice que puede recuperarlo?", a: "No. Los servicios de recuperación que te contactan después de perder una transferencia son estafas." },
+    ],
+  },
 ];
 
 const todayUtc = () => new Date().toISOString().slice(0, 10);
