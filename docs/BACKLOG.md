@@ -24,7 +24,7 @@ Take the first unchecked topic. Tick it with the publish date when it's live. Ad
 - [x] what-documents-do-casinos-ask-for (scheduled 2026-12-28) — "What documents do crypto casinos ask for in KYC?" (Casino know-how)
 - [x] crypto-gambling-budget (scheduled 2026-12-31) — "How to set a crypto gambling budget (and stick to it)" (Money)
 - [x] tron-energy-explained (scheduled 2027-01-04) — "Tron energy and bandwidth: why USDT transfers need TRX" (Crypto basics)
-- [ ] how-to-verify-a-blockchain-transaction — "How to check a transaction on a block explorer" (Crypto basics)
+- [x] how-to-verify-a-blockchain-transaction (scheduled 2027-01-07) — "How to check a transaction on a block explorer" (Crypto basics)
 - [ ] crypto-casino-bonuses-without-wagering — "No-wagering bonuses: what they are and the catches" (Casino know-how)
 - [ ] public-wifi-crypto-safety — "Using crypto on public Wi-Fi safely" (Privacy)
 - [ ] lightning-network-explained — "Bitcoin Lightning Network explained for casino players" (Crypto basics)
